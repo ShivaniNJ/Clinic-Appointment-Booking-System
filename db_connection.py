@@ -8,7 +8,7 @@ def create_connection():
         connection = mysql.connector.connect(
             host="localhost",
             user="root",
-            password="tiger",
+            password = "YOUR_MYSQL_PASSWORD",
             database="appointment_booking"
         )
 
